@@ -1,0 +1,11 @@
+{
+  "name": "rbcci-background-check",
+  "version": "1.0.0",
+  "description": "RBCCI Background Checking App",
+  "scripts": {
+    "start": "serve . -p ${PORT:-3000}"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}
